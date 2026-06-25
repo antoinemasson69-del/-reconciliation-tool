@@ -1,0 +1,183 @@
+/* ====================================================
+   BASE
+==================================================== */
+
+body {
+  margin: 0;
+  background: #F4F6F9;
+  font-family: "Inter", Arial, sans-serif;
+  color: #1F2937;
+}
+
+.app {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* ====================================================
+   HEADER
+==================================================== */
+
+header h1 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #6B7280;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+/* ====================================================
+   CARD
+==================================================== */
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+/* ====================================================
+   FILE INPUT
+==================================================== */
+
+.file-label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+input[type="file"] {
+  display: block;
+  margin-top: 10px;
+}
+
+#fileName {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #6B7280;
+}
+
+/* ====================================================
+   BUTTON
+==================================================== */
+
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2F5597;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #1E3A70;
+}
+
+/* ====================================================
+   STATUS
+==================================================== */
+
+#status {
+  margin-top: 15px;
+}
+
+.success {
+  color: #16A34A;
+  font-weight: 500;
+}
+
+.error {
+  color: #DC2626;
+  font-weight: 500;
+}
+
+/* ====================================================
+   SUMMARY
+==================================================== */
+
+.summary-box {
+  font-size: 14px;
+}
+
+.summary-box strong {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* ====================================================
+   CLEAN GRID LOOK
+==================================================== */
+
+.summary-box div {
+  margin-bottom: 6px;
+}
+
+/* KPI GRID */
+.kpi-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 15px;
+}
+
+/* KPI CARD */
+.kpi-card {
+  background: #F9FAFB;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #E5E7EB;
+  transition: 0.2s;
+}
+
+.kpi-card:hover {
+  transform: translateY(-2px);
+}
+
+/* VALUE */
+.kpi-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* LABEL */
+.kpi-label {
+  font-size: 13px;
+  color: #6B7280;
+}
+
+/* COLORS */
+.kpi-card.success {
+  border-left: 4px solid #22C55E;
+}
+
+.kpi-card.warning {
+  border-left: 4px solid #F59E0B;
+}
+
+.kpi-card.danger {
+  border-left: 4px solid #EF4444;
+}
+
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 12px;
+  color: #9CA3AF;
+}

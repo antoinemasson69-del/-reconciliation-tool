@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Bank Reconciliation Tool</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- XLSX -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+
+  <!-- ✅ AJOUT IMPORTANT -->
+  <script src="https://cdn.jsdelivr.net/npm/exceljs/dist/exceljs.min.js"></script>
+</head>
+
+
+<body>
+
+  <div class="app">
+
+    <!-- HEADER -->
+    <header>
+      <h1>Bank Reconciliation Tool</h1>
+      <p class="subtitle">
+        Upload your bank extraction file and automatically generate a clean reconciliation report.
+      </p>
+    </header>
+
+    <!-- MAIN CARD -->
+    <div class="card">
+
+      <div class="upload-section">
+        <label class="file-label">Upload Excel file</label>
+        <input type="file" id="fileInput">
+        <div id="fileName"></div>
+      </div>
+
+      <button id="runButton">Run Reconciliation</button>
+
+      <div id="status"></div>
+
+    </div>
+
+    <!-- SUMMARY -->
+    <div id="summary" class="card summary-box"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+
+<footer>
+  <p>Automated reconciliation tool • Financial control</p>
+</footer>
+
+</html>
